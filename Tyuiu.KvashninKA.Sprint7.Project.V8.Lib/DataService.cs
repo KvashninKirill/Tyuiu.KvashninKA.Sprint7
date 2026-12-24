@@ -28,7 +28,7 @@ namespace Tyuiu.KvashninKA.Sprint7.Project.V8.Lib
 
                 string[] row = lines[i].Split(';');
 
-                if (row.Length != 10)
+                if (!CheckRow(row))
                 {
                     throw new FormatException("Ошибка в строке " + (i + 1));
                 }

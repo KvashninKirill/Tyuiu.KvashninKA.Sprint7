@@ -135,6 +135,7 @@
             menuExit_KKA.Size = new Size(234, 22);
             menuExit_KKA.Text = "Выход";
             menuExit_KKA.ToolTipText = "Закрыть программу";
+            menuExit_KKA.Click += menuExit_KKA_Click;
             // 
             // menuTrips_KKA
             // 
@@ -147,7 +148,7 @@
             // 
             menuAdd_KKA.Name = "menuAdd_KKA";
             menuAdd_KKA.ShortcutKeys = Keys.Insert;
-            menuAdd_KKA.Size = new Size(180, 22);
+            menuAdd_KKA.Size = new Size(162, 22);
             menuAdd_KKA.Text = "Добавить";
             menuAdd_KKA.ToolTipText = "Внести новый рейс";
             menuAdd_KKA.Click += buttonAdd_KKA_Click;
@@ -156,7 +157,7 @@
             // 
             menuEdit_KKA.Name = "menuEdit_KKA";
             menuEdit_KKA.ShortcutKeys = Keys.F2;
-            menuEdit_KKA.Size = new Size(180, 22);
+            menuEdit_KKA.Size = new Size(162, 22);
             menuEdit_KKA.Text = "Изменить";
             menuEdit_KKA.ToolTipText = "Изменить выбранный рейс";
             menuEdit_KKA.Click += buttonEdit_KKA_Click;
@@ -165,7 +166,7 @@
             // 
             menuDelete_KKA.Name = "menuDelete_KKA";
             menuDelete_KKA.ShortcutKeys = Keys.Delete;
-            menuDelete_KKA.Size = new Size(180, 22);
+            menuDelete_KKA.Size = new Size(162, 22);
             menuDelete_KKA.Text = "Удалить";
             menuDelete_KKA.ToolTipText = "Удалить выбранный рейс";
             menuDelete_KKA.Click += buttonDelete_KKA_Click;

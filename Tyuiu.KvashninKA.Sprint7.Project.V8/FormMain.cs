@@ -26,14 +26,14 @@ namespace Tyuiu.KvashninKA.Sprint7.Project.V8
             SetToolTips();
             SetHotKeys();
 
-            dataGridViewTrips_KKA.RowHeadersVisible = false;
+            dataGridViewTrips_KKA.ColumnCount = 10;
 
             foreach (DataGridViewColumn column in dataGridViewTrips_KKA.Columns)
             {
                 column.SortMode = DataGridViewColumnSortMode.Programmatic;
             }
 
-            dataGridViewTrips_KKA.ColumnCount = 10;
+            dataGridViewTrips_KKA.RowHeadersVisible = false;
 
             dataGridViewTrips_KKA.Columns[0].Name = "columnDeparture_KKA";
             dataGridViewTrips_KKA.Columns[1].Name = "columnArrival_KKA";
